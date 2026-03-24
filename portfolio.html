@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gloria Ogbodo</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: linear-gradient(135deg, #0a192f, #112240);
+      color: #e6edf3;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 2rem 1.2rem;
+    }
+
+    header {
+      margin-bottom: 2rem;
+    }
+
+    header h1 {
+      font-size: 2.3rem;
+      font-weight: 600;
+    }
+
+    header p {
+      margin-top: 0.4rem;
+      opacity: 0.85;
+    }
+
+    a {
+      color: #64ffda;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+
+    h2 {
+      font-size: 1.3rem;
+      margin-bottom: 0.8rem;
+      color: #ccd6f6;
+    }
+
+    p, li {
+      line-height: 1.6;
+      font-size: 0.95rem;
+    }
+
+    ul {
+      margin-left: 1.2rem;
+      margin-top: 0.5rem;
+    }
+
+    .projects {
+      display: grid;
+      gap: 1rem;
+    }
+
+    .project {
+      padding: 1rem;
+      border-radius: 10px;
+      background: rgba(255,255,255,0.03);
+      transition: 0.2s ease;
+    }
+
+    .project:hover {
+      background: rgba(255,255,255,0.07);
+    }
+
+    .skills span {
+      display: inline-block;
+      background: rgba(255,255,255,0.08);
+      padding: 6px 10px;
+      border-radius: 15px;
+      margin: 4px 4px 0 0;
+      font-size: 0.85rem;
+    }
+
+    footer {
+      margin-top: 2rem;
+      font-size: 0.85rem;
+      opacity: 0.6;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <header>
+      <h1>Gloria Ogbodo</h1>
+      <p>Backend Developer</p>
+      <p>
+        Lagos, Nigeria • 
+        <a href="mailto:glorious27@gmail.com">Email</a> • 
+        <a href="https://www.linkedin.com/in/gloria-ogbodo" target="_blank">LinkedIn</a>
+      </p>
+    </header>
+
+    <section class="card">
+      <h2>About</h2>
+      <p>
+        I’m a backend-focused Computer Engineering graduate who enjoys building APIs and working with data-driven systems using Node.js and Python. I’ve worked on team projects and hackathons, and I like solving practical problems with simple, reliable systems.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Projects</h2>
+
+      <div class="projects">
+
+        <div class="project">
+          <a href="https://github.com/Glorious21/Real-Time-Data-Aggregation-Service.git" target="_blank">
+            Real-Time Data Aggregation Service
+          </a>
+          <p>Node.js • Express • REST APIs</p>
+          <ul>
+            <li>Combined data from multiple APIs into one service</li>
+            <li>Improved performance using async operations</li>
+            <li>Handled API failures properly</li>
+          </ul>
+        </div>
+
+        <div class="project">
+          <a href="https://github.com/socscuniben/voting-platform.git" target="_blank">
+            Voting Platform — SOCSUNIBEN
+          </a>
+          <ul>
+            <li>Worked on backend logic for voting system</li>
+            <li>Handled API requests and responses</li>
+            <li>Collaborated with a team</li>
+          </ul>
+        </div>
+
+        <div class="project">
+          <a href="https://github.com/Arewa100/Gigstream.git" target="_blank">
+            GigStream (Hackathon Winner)
+          </a>
+          <ul>
+            <li>Built backend features for a hackathon project</li>
+            <li>Integrated APIs and handled user workflows</li>
+            <li>Worked under tight deadlines</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Skills</h2>
+      <div class="skills">
+        <span>Python</span>
+        <span>JavaScript</span>
+        <span>Node.js</span>
+        <span>Express</span>
+        <span>REST APIs</span>
+        <span>Git</span>
+        <span>Linux</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Education</h2>
+      <p>University of Benin — Computer Engineering (2:1, 2025)</p>
+    </section>
+
+    <section class="card">
+  <h2>Contact</h2>
+  <p>If you’d like to work with me or just connect, feel free to reach out.</p>
+
+  <p>
+    📧 <a href="mailto:glorious27@gmail.com">glorious27@gmail.com</a><br>
+    🔗 <a href="https://www.linkedin.com/in/gloria-ogbodo" target="_blank">LinkedIn</a><br>
+    💻 <a href="https://github.com/Glorious21" target="_blank">GitHub</a>
+  </p>
+
+  <p style="margin-top: 10px; opacity: 0.8;">
+    I’m open to backend roles, internships, and collaboration on interesting projects.
+  </p>
+</section>
+
+    <footer>
+      <p>© 2026</p>
+
+    </footer>
+
+  </div>
+
+</body>
+</html>
